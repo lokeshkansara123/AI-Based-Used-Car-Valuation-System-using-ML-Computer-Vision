@@ -1,0 +1,12 @@
+--extra-index-url https://download.pytorch.org/whl/cpu, aur torch ko torch==<version>+cpu
+fastapi
+uvicorn
+python-multipart
+torch
+torchvision
+pillow
+pandas
+numpy
+scikit-learn==1.6.1
+xgboost
+joblib
